@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Data;
 using System.Data.SqlTypes;
+using System.Diagnostics;
 
 namespace Gedaq.SqlClient.Attributes
 {
@@ -8,6 +9,7 @@ namespace Gedaq.SqlClient.Attributes
     /// An attribute for specifying a parameter passed in a request.
     /// </summary>
     /// <seealso href="https://github.com/SoftStoneDevelop/Gedaq.SqlClient/blob/main/Documentation/Parametr.md"/>
+    [Conditional("INCLUDE_GENERATOR_ATTRIBUTES")]
     [AttributeUsage(AttributeTargets.Class | AttributeTargets.Struct | AttributeTargets.Method, AllowMultiple = true)]
     public sealed class ParametrAttribute : Attribute
     {
